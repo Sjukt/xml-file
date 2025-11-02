@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vehicles>
+<product>
+    <vehicle_id>194908</vehicle_id>
+    <title>AMG PREMIUM / HUD / LAGERBIL</title>
+    <type>PersonalCar</type>
+    <description>Upptäck Mercedes-Benz GLE 350de Plug-in Hybrid, årsmodell 2025, i en elegant selenitgrå metallic. Denna lyxiga SUV erbjuder ett imponerande elmotorutbud på upp till 105 km och är utrustad med fyrhjulsdrift och en smidig automatlåda. Perfekt balans mellan prestanda och effektivitet med en hybriddiesel som sätter ny standard för långfärdskomfort.
+
+Interiören är en dröm med svart nappaklädsel, AMG Line premiumfinish och öppenporiga ekpaneler. Bland de avancerade funktionerna finns luftfjädringen AIRMATIC, panoramataklucka och Burmester® surroundljud.
+
+För extra säkerhet och komfort finner du adaptiv farthållare, Head-Up Display, 360-graders kamera och GUARD 360° Stöldskyddspaket. Med vinterpaket och eluppvärmbara säten är du redo för alla säsonger.
+
+Det här är bilen för dig som vill ha toppmodern teknik, elegant design och maximal komfort. Finns att se hos Hedin Automotive i Borås, kontakta tim.torstensson@hedinautomotive.se eller på 033-447524.</description>
+    <url>https://hedinautomotive.se/kop-bil/194908/pc-nc-mercedes-benz-gle-2025</url>
+    <make>Mercedes Benz</make>
+    <model>GLE</model>
+    <year>2025</year>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <image>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/238c1493-8cc1-41cf-8cad-ce4023eb9eeb-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/20fbffe0-eef3-44d5-903b-870b21c57caa-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/b4366917-9680-48f9-b00d-9793ad2763a2-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/9a6f4b88-ed5e-44bc-a845-aca50a5be48e-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/e69afa32-6309-46e1-88aa-fe43f51656f2-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/10145054-f75d-464f-934e-172118fa4560-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/9cbeb921-b8f2-4dbe-a2b6-20d5a2d700c7-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/f706bbd1-ecbc-41b4-b0c8-4ac0be57b10c-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/f8589bab-a4c4-4cce-9099-c75f0a10637a-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/57f5f07b-0b2a-4a4b-bdfb-50041797441d-preview.jpg</url>
+    </image>
+    <has_phyron_images>false</has_phyron_images>
+    <transmission>Automatisk</transmission>
+    <body_style>SUV</body_style>
+    <vin>W1NFB0GB8SB487508</vin>
+    <price>1,082,150</price>
+    <has_campaign_price>true</has_campaign_price>
+    <campaign_price>1,082,150</campaign_price>
+    <retail_price>1,112,000</retail_price>
+    <has_campaign_loan>false</has_campaign_loan>
+    <loan_name>Smarta lånet</loan_name>
+    <loan_interestrate>5.95</loan_interestrate>
+    <loan_price>12,552</loan_price>
+    <has_campaign_privateleasing>false</has_campaign_privateleasing>
+    <has_campaign_companyleasing>true</has_campaign_companyleasing>
+    <exterior_color>Grå</exterior_color>
+    <state_of_vehicles>Ny</state_of_vehicles>
+    <fuel_type>Laddhybrid</fuel_type>
+    <lagerdagar>28 days</lagerdagar>
+    <car_type>Personbil</car_type>
+    <address>
+      <street_address>Pickesjövägen 2</street_address>
+      <city>Borås</city>
+      <region>SE - West</region>
+      <country>Sweden</country>
+      <latitude>57.7146668</latitude>
+      <longitude>12.9108218</longitude>
+      <postal_code>504 31</postal_code>
+    </address>
+    <store_name>Hedin Automotive Borås</store_name>
+    <drive_train>Fyrhjulsdrift</drive_train>
+    <retailer>Hedin Göteborg Bil AB</retailer>
+    <smartalanet_price>12,551.81 SEK</smartalanet_price>
+    <foretagleasing_price>10460 SEK</foretagleasing_price>
+    <privateleasing_price>0</privateleasing_price>
+    <formansvarde />
+  </product>
+  <product>
+    <vehicle_id>194912</vehicle_id>
+    <title>Kia Sportage Plug-In Hybrid</title>
+    <type>PersonalCar</type>
+    <description>Välkommen till Hedin Automotive Kungsbacka.
+
+Vi hjälper dig med allt kring ditt bilköp från att hitta drömbilen till att välja rätt finansiering. För mer information gällande detta fordon kontakta  kontakta Jimmy Elmgren direktnummer 0300-320225, jimmy.elmgren@hedinautomotive.se</description>
+    <url>https://hedinautomotive.se/kop-bil/194912/pc-nc-kia-sportage-plug-in-hybrid-2025</url>
+    <make>Kia</make>
+    <model>Sportage Plug-In Hybrid</model>
+    <year>2025</year>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <image>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/822656d1-a90d-4870-983e-ad9f783c7cb0-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/c2c1112c-ec4d-4829-aadc-72a860dd1d5e-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/0045a873-e5b6-4aca-83e7-c04e26e02e1e-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/56103ca1-7fc6-49bf-8dbf-bde672d0af02-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/8c5758bd-0778-4360-8b35-9b14af8a75ab-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/c387c740-279e-4fd9-8f05-7c1973915abb-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/49d56c8a-3806-442b-9b19-49624596d1a2-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/0f7060a9-7d2e-4b5e-87ce-573b85fdfb7e-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/0541c2e7-a3e3-429c-a99e-40009317f49d-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/ac903e80-11cb-45f8-83d3-b9aac1f85a50-preview.jpg</url>
+    </image>
+    <has_phyron_images>false</has_phyron_images>
+    <transmission>Automatisk</transmission>
+    <body_style>SUV</body_style>
+    <vin>02BD1B5A-D018-45F9-9A82-CDB1AB253AA4</vin>
+    <price>478,500</price>
+    <has_campaign_price>true</has_campaign_price>
+    <campaign_price>478,500</campaign_price>
+    <retail_price>530,300</retail_price>
+    <has_campaign_loan>false</has_campaign_loan>
+    <loan_name>Kia billån</loan_name>
+    <loan_interestrate>6.25</loan_interestrate>
+    <loan_price>3,441</loan_price>
+    <has_campaign_privateleasing>true</has_campaign_privateleasing>
+    <has_campaign_companyleasing>true</has_campaign_companyleasing>
+    <exterior_color>Vit</exterior_color>
+    <state_of_vehicles>Ny</state_of_vehicles>
+    <fuel_type>Laddhybrid</fuel_type>
+    <lagerdagar>28 days</lagerdagar>
+    <car_type>Personbil</car_type>
+    <address>
+      <street_address>Hedebrovägen 15</street_address>
+      <city>Kungsbacka</city>
+      <region>SE - West</region>
+      <country>Sweden</country>
+      <latitude>57.5138103</latitude>
+      <longitude>12.0797858</longitude>
+      <postal_code>434 39</postal_code>
+    </address>
+    <store_name>Hedin Automotive Kungsbacka</store_name>
+    <drive_train>Fyrhjulsdrift</drive_train>
+    <horsepower>265.00</horsepower>
+    <retailer>Hedin Göteborg Bil AB</retailer>
+    <smartalanet_price>3,441.19 SEK</smartalanet_price>
+    <foretagleasing_price>4625 SEK</foretagleasing_price>
+    <privateleasing_price>5595.00 SEK</privateleasing_price>
+    <formansvarde />
+  </product>
+  <product>
+    <vehicle_id>194922</vehicle_id>
+    <title>AMG PREMIUM PLUS / HUD / LAGERBIL</title>
+    <type>PersonalCar</type>
+    <description>Upptäck en helt ny Mercedes-Benz CLE 220D AMG Line Premium Plus Coupe från 2024 – en bil som kombinerar elegans, teknik och körglädje. Utsidan glänser i obsidiansvart metallic och kompletteras av 20" AMG lättmetallfälgar för en sportig och exklusiv framtoning.
+
+Bilen drivs av en kraftfull och effektiv dieselmotor på 197 hk, kombinerad med en smidig automatlåda och framhjulsdrift. Med imponerande bränsleförbrukning och låga CO2-utsläpp är detta ett miljövänligt alternativ utan kompromisser. 
+
+Interiören erbjuder lyx och komfort för 5 personer med läderklädsel i macchiatobeige och svart, eljusterbara stolar med minne och ventilation samt ett panoramatak för extra rymd. Med detaljer som Burmester 3D ljudsystem, Head-Up Display, och ett trådlöst laddsystem för mobilen är detta en plats där teknik och bekvämlighet möts.
+
+Extra tillval inkluderar en 360-graders kamera, parkeringsvärmare, och dragkrok, vilket gör bilen lika praktisk som elegant. Förarassistentpaket Plus erbjuder en trygg och säker körupplevelse.
+
+Välkommen till Hedin Automotive Borås för att uppleva denna lagerbil på plats. Låt oss hjälpa dig att göra denna Mercedes-Benz till din drömbil!</description>
+    <url>https://hedinautomotive.se/kop-bil/194922/pc-nc-mercedes-benz-cle-2024</url>
+    <make>Mercedes Benz</make>
+    <model>CLE</model>
+    <year>2024</year>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <image>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/74738da2-4c2b-4b9b-9e23-9e6325aea7f8-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/78b325d1-303c-4ad4-931e-97332fd81bbd-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/eddcecc1-aa75-4139-b0c9-224e6d503598-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/1ef84763-ee08-44c5-83db-8eb18cdf3eda-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/bc3a4440-bf4d-4420-b687-4dff1a4e510b-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/ecee17fa-bd9a-4fdf-839c-5c4942764961-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/26aec439-6738-4df3-9736-2565c864ccca-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/3779e044-d34f-40ba-a99d-7fb900d9bbe9-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/be37c7e5-50a9-43b0-8f17-b833bacd2156-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/c75553a0-2049-4db3-af64-31489a8ac9fd-preview.jpg</url>
+    </image>
+    <has_phyron_images>false</has_phyron_images>
+    <transmission>Automatisk</transmission>
+    <body_style>Coupé</body_style>
+    <vin>W1KMJ0EB4RF002147</vin>
+    <price>879,300</price>
+    <has_campaign_price>true</has_campaign_price>
+    <campaign_price>879,300</campaign_price>
+    <retail_price>939,500</retail_price>
+    <has_campaign_loan>false</has_campaign_loan>
+    <loan_name>Smarta lånet</loan_name>
+    <loan_interestrate>5.95</loan_interestrate>
+    <loan_price>10,199</loan_price>
+    <has_campaign_privateleasing>false</has_campaign_privateleasing>
+    <has_campaign_companyleasing>true</has_campaign_companyleasing>
+    <exterior_color>Svart</exterior_color>
+    <state_of_vehicles>Ny</state_of_vehicles>
+    <fuel_type>Diesel</fuel_type>
+    <lagerdagar>739554 days</lagerdagar>
+    <car_type>Personbil</car_type>
+    <address>
+      <street_address>Pickesjövägen 2</street_address>
+      <city>Borås</city>
+      <region>SE - West</region>
+      <country>Sweden</country>
+      <latitude>57.7146668</latitude>
+      <longitude>12.9108218</longitude>
+      <postal_code>504 31</postal_code>
+    </address>
+    <store_name>Hedin Automotive Borås</store_name>
+    <drive_train>Framhjulsdrift</drive_train>
+    <horsepower>197.00</horsepower>
+    <retailer>Hedin Göteborg Bil AB</retailer>
+    <smartalanet_price>10,198.96 SEK</smartalanet_price>
+    <foretagleasing_price>8499 SEK</foretagleasing_price>
+    <privateleasing_price>0</privateleasing_price>
+    <formansvarde />
+  </product>
+  <product>
+    <vehicle_id>194934</vehicle_id>
+    <title>AMG PREMIUM PLUS / NIGHTPACKAGE II / LAGERBIL</title>
+    <type>PersonalCar</type>
+    <description>Utforska framtidens körning med den exklusiva 2025 Mercedes AMG GLB 35 4MATIC! Denna station wagon kombinerar avancerad design, kraftfull prestanda och imponerande komfort. Den eleganta grå exteriören kompletteras av AMG:s signaturlinjer och 21-tums lättmetallfälgar, medan interiören erbjuder plats för fem i en miljö av lyx och teknik. 
+
+Under huven gömmer sig en turbomatad bensinmotor med hela 306 hästkrafter och fyrhjulsdrift, perfekt för såväl stadens snabba svängar som landsvägens utmaningar. Automatlådan levererar en jämn, responsiv körupplevelse varje gång. 
+
+Bland de många premiumfunktionerna hittar du adaptiv farthållare, panoramatak, head-up display och Burmester surroundsystem. Dessutom ingår elstolar med minnesfunktion, dödvinkelassistent och en 360-graders kamera för enklare parkering. Utrustad med AMG Night Package II och röda bromsok, balanserar bilen sportighet och elegans på ett sätt bara AMG kan.  
+
+Redo att ta körningen till nästa nivå? Kontakta tim.torstensson@hedinautomotive.se eller 033-447524 för mer information</description>
+    <url>https://hedinautomotive.se/kop-bil/194934/pc-nc-mercedes-amg-glb-2025</url>
+    <make>Mercedes AMG</make>
+    <model>GLB</model>
+    <year>2025</year>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <image>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/0f0c4601-e849-4324-96c4-2d944a0b52f7-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/15ea4da9-7cbe-4df0-b227-ff2efb103b28-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/b114ad01-790c-4c30-94cb-c8cf06f63d83-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/d68bd906-ca2a-4ae9-8934-fad04d5dd841-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/c96636b8-14b5-4dac-a099-3ad37d6b687d-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/2f86df10-dfda-4930-a8ab-ebf7866dbdf3-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/2f20c17e-0780-47da-8acf-f983467f1610-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/f4a0704f-877f-48f9-8a03-01bc52e74149-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/c5d2497d-c4ee-4b24-88e8-79ee1bd85747-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/662072a3-9014-48af-8422-b7140a99701a-preview.jpg</url>
+    </image>
+    <has_phyron_images>false</has_phyron_images>
+    <transmission>Automatisk</transmission>
+    <body_style>Kombi</body_style>
+    <vin>W1N4M5BB6SW429122</vin>
+    <price>715,000</price>
+    <has_campaign_price>true</has_campaign_price>
+    <campaign_price>715,000</campaign_price>
+    <retail_price>837,300</retail_price>
+    <has_campaign_loan>false</has_campaign_loan>
+    <loan_name>Smarta lånet</loan_name>
+    <loan_interestrate>5.95</loan_interestrate>
+    <loan_price>8,293</loan_price>
+    <has_campaign_privateleasing>false</has_campaign_privateleasing>
+    <has_campaign_companyleasing>true</has_campaign_companyleasing>
+    <exterior_color>Grå</exterior_color>
+    <state_of_vehicles>Ny</state_of_vehicles>
+    <fuel_type>Bensin</fuel_type>
+    <lagerdagar>28 days</lagerdagar>
+    <car_type>Personbil</car_type>
+    <address>
+      <street_address>Pickesjövägen 2</street_address>
+      <city>Borås</city>
+      <region>SE - West</region>
+      <country>Sweden</country>
+      <latitude>57.7146668</latitude>
+      <longitude>12.9108218</longitude>
+      <postal_code>504 31</postal_code>
+    </address>
+    <store_name>Hedin Automotive Borås</store_name>
+    <drive_train>Fyrhjulsdrift</drive_train>
+    <horsepower>306.00</horsepower>
+    <retailer>Hedin Göteborg Bil AB</retailer>
+    <smartalanet_price>8,293.25 SEK</smartalanet_price>
+    <foretagleasing_price>6911 SEK</foretagleasing_price>
+    <privateleasing_price>0</privateleasing_price>
+    <formansvarde />
+  </product>
+  <product>
+    <vehicle_id>194971</vehicle_id>
+    <title>Kia EV3</title>
+    <type>PersonalCar</type>
+    <description>Upptäck nästa steg i framtidens bilkörning med den helt nya Kia EV3 Long Range! Denna moderna elbil är en praktisk och elegant SUV från modellår 2025, perfekt för dig som söker en kombination av stil, hållbarhet och funktionalitet. Med en imponerande räckvidd på upp till 60 mil, framhjulsdrift och smidig automatisk växellåda är varje resa både effektiv och njutbar. 
+
+Interiören är rymlig nog för fem passagerare och full av smarta funktioner som anpassad farthållare, backkamera, kollisionsvarning och inbyggd GPS. Säkerhet och komfort står i centrum med LED-strålkastare, körfilsassistans, rattvärme och sätesvärme. För dig som älskar teknik, erbjuder bilen både Apple CarPlay och Android Auto.
+
+Med nollutsläpp och fokus på miljövänliga lösningar är Kia EV3 det perfekta valet för både stadskörning och långresor. Kontakta Simon Johansson på 076 723 12 91 eller via mail på simon.johansson@hedinautomotive.se för mer information och för att boka en visning. Vi hjälper dig gärna med finansiering och svarar på alla dina frågor. Välkommen till Hedin Automotive KIA Trollhättan!
+</description>
+    <url>https://hedinautomotive.se/kop-bil/194971/pc-nc-kia-ev3-2025</url>
+    <make>Kia</make>
+    <model>EV3</model>
+    <year>2025</year>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <image>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/20d09d86-95df-4a98-b293-3a43db7345fb-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/2a255bc5-d9bf-4a67-96d5-bdeb8a93d805-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/e7d66b12-cb7e-4cad-911d-f8e3b00fcf82-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/44611790-ab2f-4c36-a2ca-79493dc79661-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/e34f322c-c832-429d-91a8-baac90f83eeb-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/b6c2f7d4-6cc7-4253-b874-3356e80a6d5a-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/e38c0fd5-7db0-4aad-a2ac-348df8b97407-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/8da75483-3d7e-4731-a979-cae2c5b6c44d-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/39fb517c-54af-4bea-bc92-ab20245d80f8-preview.jpg</url>
+      <url>https://cdne-cdn-prod-polaris-prod.azureedge.net/vehicles/1b3aed8f-37d4-42a1-bc73-9820cd00c4e3-preview.jpg</url>
+    </image>
+    <has_phyron_images>true</has_phyron_images>
+    <transmission>Automatisk</transmission>
+    <body_style>SUV</body_style>
+    <vin>XX</vin>
+    <price>200,000</price>
+    <has_campaign_price>false</has_campaign_price>
+    <retail_price>200,000</retail_price>
+    <has_campaign_loan>false</has_campaign_loan>
+    <loan_name>Kia billån</loan_name>
+    <loan_interestrate>6.25</loan_interestrate>
+    <loan_price>3,301</loan_price>
+    <has_campaign_privateleasing>true</has_campaign_privateleasing>
+    <has_campaign_companyleasing>false</has_campaign_companyleasing>
+    <exterior_color>Vit</exterior_color>
+    <state_of_vehicles>Ny</state_of_vehicles>
+    <fuel_type>El</fuel_type>
+    <lagerdagar>27 days</lagerdagar>
+    <car_type>Personbil</car_type>
+    <address>
+      <street_address>Överbyvägen 29</street_address>
+      <city>Trollhättan</city>
+      <region>SE - West</region>
+      <country>Sweden</country>
+      <latitude>58.3174888</latitude>
+      <longitude>12.3116765</longitude>
+      <postal_code>461 70</postal_code>
+    </address>
+    <store_name>Hedin Automotive KIA Trollhättan</store_name>
+    <drive_train>Framhjulsdrift</drive_train>
+    <retailer>Hedin Göteborg Bil AB</retailer>
+    <smartalanet_price>3,300.95 SEK</smartalanet_price>
+    <foretagleasing_price>0</foretagleasing_price>
+    <privateleasing_price>4495.00 SEK</privateleasing_price>
+    <formansvarde />
+  </product>
+</vehicles>
