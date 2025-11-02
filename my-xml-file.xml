@@ -303,9 +303,9 @@ Med nollutsläpp och fokus på miljövänliga lösningar är Kia EV3 det perfekt
     <transmission>Automatisk</transmission>
     <body_style>SUV</body_style>
     <vin>XX</vin>
-    <price>200,000</price>
+    <price>300,000</price>
     <has_campaign_price>false</has_campaign_price>
-    <retail_price>200,000</retail_price>
+    <retail_price>300,000</retail_price>
     <has_campaign_loan>false</has_campaign_loan>
     <loan_name>Kia billån</loan_name>
     <loan_interestrate>6.25</loan_interestrate>
